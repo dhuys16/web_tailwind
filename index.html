@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio</title>
+    <link href="./output.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" 
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+    <body class="min-h-screen bg-slate-50 dark:bg-black dark:text-white">
+      <header class="bg-yellow-800 text-white sticky top-0 z-10">
+        <section class="max-w-4xl mx-auto p-4 flex justify-between items-center">
+          <h1 class="text-3xl font-medium">
+            <a href="#hero">🐱Dhuyz</a>
+          </h1>
+          <div>
+            <button id="menu-btn" class="text-3xl sm:hidden cursor-pointer">
+              &#9776;
+            </button>
+            <nav id="menu" class=" hidden sm:block space-x-8 text-xl" aria-label="main">
+              <a href="#about" class="hover:opacity-90">About</a>
+              <a href="#portofolio" class="hover:opacity-90">Portofolio</a>
+              <a href="#contact" class="hover:opacity-90">Contact us</a>
+            </nav>
+          </div>
+        </section>
+      </header>
+      <main class="max-w-4xl mx-auto">
+        <section id="hero" class="flex flex-col-reverse justify-center sm:flex-row
+         p-6 items-center gap-8 mb-12">
+         <article class="sm:w-1/2">
+          <div class="flex items-center sm:flex-col-reverse">
+            <h2 class="max-w-md text-4xl font-bold text-center sm:text-5xl 
+            sm:text-left text-slate-900 dark:text-white">
+              Bringing <span class="text-indigo-700 dark:text-indigo-300">energy, fresh ideas</span> and <span class="text-indigo-700 dark:text-indigo-300">high commitment</span> to every project.
+            </h2>
+            <i class="fa-solid fa-cat text-[150px] text-yellow-500"></i>
+            </div>
+          <p class="max-w-md text-2xl mt-4 text-center sm:text-left text-slate-700 dark:text-slate-400 ">
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Possimus id quo quaerat beatae quae voluptatibus blanditiis voluptate natus voluptatem rem?
+          <p class="max-w-md text-2xl mt-4 text-center sm:text-left text-slate-700 dark:text-slate-400 ">
+            Lorem ipsum dolor sit amet.
+          </p>
+          </article> 
+        </section>
+        <hr class="mx-auto bg-black dark:bg-white w-1/2">
+        <section id="about" class="p-6 my-12">
+          <h2 class="text-4xl font-bold text-center sm:text-5xl mb-6 text-slate-900 dark:text-white">
+            About me
+          </h2>
+          <div class="flex gap-[20px] items-center">
+                <img src="foto.jpg" alt="Dhiyazein Firjatullah" class="w-[200px] h-[200px] rounded-full  border-3 border-black dark:border-white">
+                <div class="bg-white p-[10px] rounded-2xl">
+                    <p class="text-black">hallo, saya Dhiyazein Firjatullah. biasa dipanggil Dhiyaz. saya mahasiswa di politeknik IDN jurusan TRPL. 
+                    saya tertarik dengan dunia IT terutama Programming dan software developing. Saya memiliki ketertarikan dalam 
+                    membangun aplikasi dan memecahkan masalah menggunakan teknologi. Saya senang belajar hal baru di bidang pemrograman, khususnya web development dan software engineering.</p>
+                </div>
+            </div>
+        </section>
+        <hr class="mx-auto bg-black dark:bg-white w-1/2">
+        <section id="portofolio" class="p-6 my-12">
+          <h2 class="text-4xl font-bold text-center sm:text-5xl mb-6 text-slate-900 dark:text-white">
+            Portofolio
+          </h2>
+          <div class=" text-white dark:text-black justify-center">
+            <div class="my-[20px] bg-white border-2 border-black h-[500px] rounded-2xl py-[10px] px-[15px]">
+              <img src="project.jpeg" alt="project 1" class="border-white dark:bg-black mx-auto border-2">
+              <a href="" class="text-black block w-fit mx-auto">Link URL</a>
+            </div>
+            <div class="my-[20px]  bg-white border-2 border-black h-[500px] rounded-2xl py-[10px] px-[15px]">
+              <img src="project.jpeg" alt="project 1" class="border-white dark:bg-black mx-auto border-2">
+              <a href="" class="text-black block w-fit mx-auto">Link URL</a>
+            </div>
+            <div class="my-[20px] bg-white border-2 border-black h-[500px] rounded-2xl py-[10px] px-[15px]">
+              <img src="project.jpeg" alt="project 1" class="border-white dark:bg-black mx-auto border-2">
+              <a href="" class="text-black block w-fit mx-auto">Link URL</a>
+            </div>
+            <div class="my-[20px] bg-white border-2 border-black h-[500px] rounded-2xl py-[10px] px-[15px]">
+              <img src="project.jpeg" alt="project 1" class="border-white dark:bg-black mx-auto border-2">
+              <a href="" class="text-black block w-fit mx-auto">Link URL</a>
+            </div>
+          </div>
+        </section>
+        <hr class="mx-auto bg-black dark:bg-white w-1/2">
+        <section id="contact" class="p-6 my-12">
+          <h2 class="text-4xl font-bold text-center sm:text-5xl mb-6 text-slate-900 dark:text-white">
+            Contact us
+          </h2>
+           <form id="contact-form" class="space-y-4" action="https://formspree.io/f/xanbzpzl" method="POST">
+      
+      <!-- Nama -->
+      <div>
+        <label for="name" class="block text-sm font-medium text-gray-700">Name</label>
+        <input type="text" id="name" name="name" required
+          class="mt-1 block w-full rounded-lg border border-gray-300 p-2 focus:border-yellow-500 focus:ring focus:ring-yellow-200" />
+      </div>
+
+      <!-- Email -->
+      <div>
+        <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+        <input type="email" id="email" name="email" required
+          class="mt-1 block w-full rounded-lg border border-gray-300 p-2 focus:border-yellow-500 focus:ring focus:ring-yellow-200" />
+      </div>
+
+      <!-- Pesan -->
+      <div>
+        <label for="message" class="block text-sm font-medium text-gray-700">Message</label>
+        <textarea id="message" name="message" rows="4" required
+          class="mt-1 block w-fu  ll rounded-lg border border-gray-300 p-2 focus:border-yellow-500 focus:ring focus:ring-yellow-200"></textarea>
+      </div>
+
+      <!-- Tombol -->
+      <button type="submit"
+        class="w-full bg-yellow-500 hover:bg-yellow-600 text-white font-semibold py-2 px-4 rounded-lg transition">
+        Send Message
+      </button>
+    </form>
+      </section>
+      </main>
+      <footer class="bg-yellow-800 w-full h-28 p-6 flex justify-between">
+        <div>
+          <p>Dhuyz.inc</p>
+          <p>jonggol</p>
+          <p>politeknik IDN</p>
+        </div>
+        <p class="my-auto">Copyright &copy 2025</p>
+      </footer>
+    </body>
+</html>
